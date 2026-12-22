@@ -9,7 +9,7 @@ WORKDIR /app
 COPY package.json /app/
 COPY pnpm-lock.yaml /app/
 ENV HUSKY=0
-RUN pnpm i --no-frozen-lockfile
+RUN pnpm install --frozen-lockfile
 
 COPY ./ /app/
 RUN mkdir -p /app/public
